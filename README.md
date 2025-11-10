@@ -1,27 +1,33 @@
-# Ordenha
+🐄 CLP Inteligente para Automação de Ambiente de Ordenha
 
+Atendendo a uma demanda específica de um cliente, concluí recentemente o desenvolvimento de um CLP (Controlador Lógico Programável) voltado para o controle automatizado de ambientes de ordenha.
 
+O projeto foi construído com base em tecnologia IoT, utilizando componentes do ecossistema Arduino, garantindo flexibilidade, conectividade e baixo custo de manutenção.
 
-A pedido de um cliente, essa semana foi finalizado o desenvolvimento de um CLP para controle de ambiente de ordenha.
+⚙️ Especificações do Hardware
 
-O CLP foi desenvolvido com hardware do universo IOT, especificamente componentes para arduino.
+9 relés para acionamento de cargas diversas
 
-O Hardware interno possui as seguintes especificações:
-
-9 reles para uso geral
 2 sensores de temperatura e umidade ambiente
+
 2 sensores de temperatura para líquidos
-2 sensores para nivel de liquidos
-Conexão com a rede utilizando modulo Ethernet
-Painel IHM com Display LCD e teclado matricial
-Alimentação Bivolt Automatica
 
+2 sensores de nível de líquidos
 
-O CLP em questão sera utilizando em automação para gestão de ordenha, sendo possivel o controle
-de ventiladores, bombas d'agua, resistencia de aquecimento, sensoriamento de boiler e resfriador.
-No painel IHM é possivel ter todo o controle das cargas conectadas ao CLP de forma individual, além de poder optar por trabalhos de forma manual ou automatizado atraves dos parametros configuraveis.
+Conectividade Ethernet para integração em rede
 
-O CLP ainda tem sua propria api e pagina web para gestão, sendo possivel fazer todo o controle, acompanhar sensoriamento em tempo real, gerar graficos e relatorios.
+Painel IHM com display LCD e teclado matricial
+
+Alimentação bivolt automática
+
+💡 Funcionalidades
+
+O sistema permite o controle completo de ventiladores, bombas d’água, resistências de aquecimento, além do monitoramento de boiler e resfriador.
+Pelo painel IHM, o operador pode gerenciar individualmente cada carga, alternar entre modo manual ou automático, e ajustar parâmetros operacionais conforme a necessidade.
+
+Além disso, o CLP conta com sua própria API e interface web, possibilitando o gerenciamento remoto, visualização em tempo real dos sensores, e geração de gráficos e relatórios de desempenho.
+
+Uma solução IoT completa para automação de processos agroindustriais, unindo eficiência, conectividade e inteligência embarcada.
 
 
 ![1](https://github.com/pkaislan123/Ordenha/assets/19216392/4d3fa7d0-2901-4a45-9f4f-6a68469e893a)
